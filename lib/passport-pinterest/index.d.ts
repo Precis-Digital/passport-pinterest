@@ -20,7 +20,7 @@ export type VerifyFunction = (
 export interface PinterestStrategyOptions {
     clientID: string;
     clientSecret: string;
-    callbackURL: string;
+    callbackURL?: string;
     scope?: string | string[];
     state?: string;
     authorizationURL?: string;
